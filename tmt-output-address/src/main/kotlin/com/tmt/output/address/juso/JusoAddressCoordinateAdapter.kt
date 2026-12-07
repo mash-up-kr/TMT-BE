@@ -22,8 +22,13 @@ class JusoAddressCoordinateAdapter(
     private val httpClient: JusoHttpClient,
     private val circuitBreaker: JusoCircuitBreaker,
     @param:Value("\${tmt.address.juso.coord-key:}") private val confmKey: String,
+    @param:Value("\${tmt.address.juso.coord-enabled:true}") private val enabled: Boolean = true,
 ) : AddressCoordinatePort {
     override fun findCoordinate(key: AddressCoordinateKey): ProjectedPoint? {
+        if (!enabled) {
+            logger.info { "juso 좌표 호출이 꺼져 있다 - tmt.address.juso.coord-enabled" }
+            throw TmtException(ErrorCode.ADDRESS_PROVIDER_UNAVAILABLE)
+        }
         if (confmKey.isBlank()) {
             logger.warn { "juso 좌표 승인키가 없다 - tmt.address.juso.coord-key 설정 확인 (검색 승인키와 다른 키다)" }
             throw TmtException(ErrorCode.ADDRESS_PROVIDER_MISCONFIGURED)

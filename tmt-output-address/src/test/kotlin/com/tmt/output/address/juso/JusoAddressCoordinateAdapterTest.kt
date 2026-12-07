@@ -68,6 +68,16 @@ class JusoAddressCoordinateAdapterTest {
         assertTrue(http.calls.isEmpty())
     }
 
+    @Test
+    fun `좌표 호출이 꺼져 있으면 호출하지 않고 502로 끊는다`() {
+        val disabled = JusoAddressCoordinateAdapter(http, breaker, confmKey = "COORD-KEY", enabled = false)
+
+        val e = assertFailsWith<TmtException> { disabled.findCoordinate(key) }
+
+        assertEquals(ErrorCode.ADDRESS_PROVIDER_UNAVAILABLE, e.errorCode)
+        assertTrue(http.calls.isEmpty())
+    }
+
     companion object {
         private val COORD_RESULT =
             """
