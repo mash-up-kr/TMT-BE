@@ -71,6 +71,9 @@ tmt:
       # 정본은 SSM /tmt-prod/address/* -> 배포 .env. 키가 없으면 ADDRESS_PROVIDER_UNAVAILABLE로 끊는다
       search-key: ${JUSO_SEARCH_KEY:}
       coord-key: ${JUSO_COORD_KEY:}
+      # 좌표 API는 해외 서버에서 호출·저장할 수 없다 — 국외 반출 금지 (TMT-451).
+      # 끄면 매장 직접 등록이 ADDRESS_PROVIDER_UNAVAILABLE로 끊긴다
+      coord-enabled: ${JUSO_COORD_ENABLED:true}
       circuit:
         # 재시도 대신 차단기 — 차단 상태에서 계속 때리면 나빠지기만 한다 (F §2-3)
         failure-threshold: 5
