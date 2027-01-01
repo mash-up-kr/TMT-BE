@@ -27,9 +27,6 @@ import org.springframework.web.bind.annotation.RequestParam
 import org.springframework.web.bind.annotation.RestController
 import java.time.Instant
 
-/**
- * 가게 상세 실구현 (TMT-229). 응답 형태·ID 표기는 mock과 같다.
- */
 @Tag(name = "가게 상세", description = "명세 v2 — B §3·§4")
 @RestController
 @RequestMapping("/v1/places/{placeId}")

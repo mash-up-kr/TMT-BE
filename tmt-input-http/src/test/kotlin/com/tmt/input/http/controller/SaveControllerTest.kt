@@ -424,7 +424,7 @@ class SaveControllerTest {
     }
 
     @Test
-    fun `본인 상세는 mock과 같은 형태로 내려간다`() {
+    fun `본인 상세는 계약 형태로 내려간다`() {
         mockMvc
             .perform(get("/v1/saves/save_9").requestAttr(UserIdArgumentResolver.USER_ID_ATTRIBUTE, 1L))
             .andExpect(status().isOk)

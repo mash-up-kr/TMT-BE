@@ -21,9 +21,6 @@ import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.bind.annotation.RequestParam
 import org.springframework.web.bind.annotation.RestController
 
-/**
- * 근처 탐색 실구현 (TMT-228). 응답 형태·ID 표기(`rv_`·`place_`·`user_`)는 mock과 같다.
- */
 @Tag(name = "근처 탐색", description = "명세 v2 — B. 근처 탐색")
 @RestController
 @RequestMapping("/v1/nearby")

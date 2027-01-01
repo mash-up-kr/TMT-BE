@@ -20,7 +20,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
 /**
- * 근처 탐색 실구현의 어댑터 계약 — 응답 형태·ID 표기·커서 왕복·필수 파라미터가 mock과 같은지 지킨다.
+ * 근처 탐색 어댑터 계약 — 응답 형태·ID 표기·커서 왕복·필수 파라미터를 지킨다.
  */
 class NearbyControllerTest {
     private var lastReviewsRequest: NearbyReviewsRequest? = null
@@ -53,7 +53,7 @@ class NearbyControllerTest {
             .build()
 
     @Test
-    fun `리뷰 카드가 mock과 같은 접두 ID 표기로 나간다`() {
+    fun `리뷰 카드가 접두 ID 표기로 나간다`() {
         reviewsResult = NearbyReviewsResult(items = listOf(reviewCard()), hasNext = false)
 
         mockMvc

@@ -26,7 +26,7 @@ sealed interface ImageAssetField {
     ) : ImageAssetField
 }
 
-/** 실구현 발급 assetId는 접두 없는 숫자 문자열이다 (TMT-202). 형식이 다르면 남의 사진과 같게 막는다. */
+/** 발급 assetId는 접두 없는 숫자 문자열이다. 형식이 다르면 남의 사진과 같게 막는다. */
 fun ImageAssetField.toSelection(): ImageAssetSelection =
     when (this) {
         is ImageAssetField.Omitted -> ImageAssetSelection.Keep

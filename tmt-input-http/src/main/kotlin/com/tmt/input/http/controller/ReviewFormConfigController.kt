@@ -7,7 +7,6 @@ import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.RequestMapping
 import org.springframework.web.bind.annotation.RestController
 
-/** 리뷰 폼 설정 실구현 (TMT-225). 응답 형태는 mock과 같다. */
 @Tag(name = "리뷰 작성", description = "명세 v2 — F. 리뷰 작성")
 @RestController
 @RequestMapping("/v1/review-form-config")

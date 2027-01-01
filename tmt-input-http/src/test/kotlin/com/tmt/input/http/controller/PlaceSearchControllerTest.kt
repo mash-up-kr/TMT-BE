@@ -21,7 +21,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 import org.springframework.test.web.servlet.setup.MockMvcBuilders
 
 /**
- * 매장 검색 실구현의 어댑터 계약 (TMT-195) — 응답 형태·ID 표기·커서 왕복·필수 파라미터가 mock과 같은지 지킨다.
+ * 매장 검색 어댑터 계약 — 응답 형태·ID 표기·커서 왕복·필수 파라미터를 지킨다.
  */
 class PlaceSearchControllerTest {
     private var lastRequest: PlaceSearchRequest? = null
@@ -59,7 +59,7 @@ class PlaceSearchControllerTest {
     }
 
     @Test
-    fun `PlaceCard가 mock과 같은 접두 ID 표기로 나간다`() {
+    fun `PlaceCard가 접두 ID 표기로 나간다`() {
         pages = listOf(PlaceSearchResult(items = listOf(placeCard(1)), hasNext = false, lastKey = null))
 
         mockMvc

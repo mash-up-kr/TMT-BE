@@ -122,7 +122,7 @@ interface NearbyQueryRepository : JpaRepository<ReviewEntity, Long> {
         fun getPhotoOrder(): Int
     }
 
-    /** 동행 태그 먼저, 그 안에서 노출 순서 — mock의 태그 나열 순서와 같다 */
+    /** 동행 태그 먼저, 그 안에서 노출 순서 */
     @Query(
         value = """
             SELECT st.save_id AS saveId, st.tag_id AS tagId, d.label AS label

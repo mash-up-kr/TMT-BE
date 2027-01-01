@@ -25,9 +25,6 @@ import org.springframework.web.bind.annotation.RequestParam
 import org.springframework.web.bind.annotation.RestController
 import java.time.Instant
 
-/**
- * 리뷰 공유 집합 실구현 (TMT-223). 응답 형태·ID 표기(`rv_`)는 mock과 같다.
- */
 @Tag(name = "그룹 가입·리뷰 공유", description = "명세 v2 — H. 그룹 게시(공유)")
 @RestController
 @RequestMapping("/v1/groups/{groupId}/review-shares")

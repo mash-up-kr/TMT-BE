@@ -18,7 +18,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 import org.springframework.test.web.servlet.setup.MockMvcBuilders
 
 /**
- * 그룹 탐색 실구현의 어댑터 계약 — 응답 형태·ID 표기·커서 왕복·정렬 검증이 mock과 같은지 지킨다.
+ * 그룹 탐색 어댑터 계약 — 응답 형태·ID 표기·커서 왕복·정렬 검증을 지킨다.
  */
 class GroupExploreControllerTest {
     private var lastRequest: GroupsRequest? = null
@@ -41,7 +41,7 @@ class GroupExploreControllerTest {
             .build()
 
     @Test
-    fun `그룹 카드가 mock과 같은 접두 ID 표기로 나간다`() {
+    fun `그룹 카드가 접두 ID 표기로 나간다`() {
         result = GroupsResult(items = listOf(card(groupId = 3)), hasNext = false)
 
         mockMvc

@@ -14,8 +14,7 @@ import org.springframework.web.bind.annotation.ResponseStatus
 import org.springframework.web.bind.annotation.RestController
 
 /**
- * 사진 업로드 presigned URL 발급 (M1) — mock을 대체하는 실구현 (TMT-202).
- * 응답 형태(assetId·uploadUrl·expiresAt)는 mock과 같다.
+ * 사진 업로드 presigned URL 발급 (M1).
  */
 @Tag(name = "미디어", description = "명세 v2 — F §3-2")
 @RestController

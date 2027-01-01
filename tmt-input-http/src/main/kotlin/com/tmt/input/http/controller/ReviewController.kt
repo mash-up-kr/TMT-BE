@@ -18,8 +18,7 @@ import org.springframework.web.bind.annotation.ResponseStatus
 import org.springframework.web.bind.annotation.RestController
 
 /**
- * 공개 리뷰 상세·삭제 실구현 (TMT-226) — mock을 대체한다. 응답 형태는 mock과 같고
- * reviewId 표기만 실구현의 `rv_` 접두를 따른다 (TMT-228 결정).
+ * 공개 리뷰 상세·삭제. reviewId는 `rv_` 접두를 따른다.
  */
 @Tag(name = "리뷰 상세", description = "명세 v2 — I §6-3·§6-4")
 @RestController

@@ -79,7 +79,7 @@ class WebConfigCorsTest {
     }
 
     @Test
-    fun `mock API가 쓰는 메서드를 모두 허용한다`() {
+    fun `API가 쓰는 메서드를 모두 허용한다`() {
         listOf(
             HttpMethod.GET,
             HttpMethod.HEAD,

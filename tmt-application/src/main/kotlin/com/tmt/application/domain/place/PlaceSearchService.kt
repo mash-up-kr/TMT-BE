@@ -35,7 +35,7 @@ class PlaceSearchService(
             throw TmtException(ErrorCode.VALIDATION_FAILED, "latitude·longitude는 위경도 범위 안이어야 합니다.")
         }
 
-        // 없는·비활성 칩은 mock과 같게 빈 결과다 — 쿼리를 낼 이유가 없다
+        // 없는·비활성 칩은 빈 결과다 — 쿼리를 낼 이유가 없다
         if (request.curationTagId != null && !curationTagPort.existsActiveTag(request.curationTagId)) {
             return PlaceSearchResult(emptyList(), hasNext = false, lastKey = null)
         }

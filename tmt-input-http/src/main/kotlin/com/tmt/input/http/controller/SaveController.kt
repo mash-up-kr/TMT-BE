@@ -46,9 +46,6 @@ import org.springframework.web.bind.annotation.RestController
 import java.net.URI
 import java.time.Instant
 
-/**
- * 저장·리뷰 작성 실구현 (TMT-224·TMT-193 POST · TMT-225 나머지). 응답 형태·ID 표기는 mock과 같다.
- */
 @Tag(name = "저장·리뷰 작성", description = "명세 v2 — F. 리뷰 작성 · G. 이어쓰기 · I. 리뷰 상세")
 @RestController
 @RequestMapping("/v1/saves")

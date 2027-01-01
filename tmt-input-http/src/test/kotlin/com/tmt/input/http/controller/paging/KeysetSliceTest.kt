@@ -69,7 +69,7 @@ class KeysetSliceTest {
         return ids
     }
 
-    /** 키셋 조회 한 페이지 — 실구현의 `WHERE (updated_at, save_id) < (?, ?)`에 해당한다. */
+    /** 키셋 조회 한 페이지 — 조회 쿼리의 `WHERE (updated_at, save_id) < (?, ?)`에 해당한다. */
     private fun read(
         rows: List<Row>,
         cursor: String?,

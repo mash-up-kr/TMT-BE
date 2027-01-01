@@ -23,7 +23,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
 /**
- * 가게 상세 실구현의 어댑터 계약 — 응답 형태·ID 표기·찜 멱등이 mock과 같은지 지킨다.
+ * 가게 상세 어댑터 계약 — 응답 형태·ID 표기·찜 멱등을 지킨다.
  */
 class PlaceDetailControllerTest {
     private val favorites = mutableSetOf<Pair<Long, Long>>()
@@ -87,7 +87,7 @@ class PlaceDetailControllerTest {
             .build()
 
     @Test
-    fun `상세가 mock과 같은 필드로 나간다`() {
+    fun `상세가 계약 필드로 나간다`() {
         mockMvc
             .perform(get("/v1/places/place_5").requestAttr(UserIdArgumentResolver.USER_ID_ATTRIBUTE, 1L))
             .andExpect(status().isOk)

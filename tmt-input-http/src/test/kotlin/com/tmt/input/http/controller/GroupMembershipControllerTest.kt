@@ -32,7 +32,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
-/** 가입·탈퇴 실구현의 어댑터 계약 — 응답 형태·ID 표기·멱등 재현이 mock과 같은지 지킨다. */
+/** 가입·탈퇴 어댑터 계약 — 응답 형태·ID 표기·멱등 재현을 지킨다. */
 class GroupMembershipControllerTest {
     private var preview =
         JoinPreviewView(
@@ -93,7 +93,7 @@ class GroupMembershipControllerTest {
     )
 
     @Test
-    fun `가입 팝업이 mock과 같은 형태로 나간다 — group_ 접두·blockedReason null`() {
+    fun `가입 팝업이 group_ 접두와 blockedReason null로 나간다`() {
         mockMvc
             .perform(get("/v1/groups/group_1/join-preview").requestAttr(UserIdArgumentResolver.USER_ID_ATTRIBUTE, 1L))
             .andExpect(status().isOk)
