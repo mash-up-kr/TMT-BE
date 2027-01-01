@@ -31,7 +31,7 @@ interface GroupReviewQueryRepository : JpaRepository<GroupReviewShareEntity, Lon
     ): Boolean
 
     /**
-     * 리뷰 최신순 (created_at, review_id) 내림차순 키셋 — mock과 같은 정렬이다.
+     * 리뷰 최신순 (created_at, review_id) 내림차순 키셋.
      * share_gate_ix는 공유 시각 기준이라 이 정렬을 못 태우지만, 그룹당 공유는 수백 규모라 감수한다.
      */
     @Query(

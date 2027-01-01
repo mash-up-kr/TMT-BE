@@ -33,7 +33,7 @@ import java.time.Instant
 import kotlin.math.roundToInt
 
 /**
- * 마이페이지·타인 프로필 (TMT-274) — UserMockController를 대체하는 실구현.
+ * 마이페이지·타인 프로필 (TMT-274).
  * 본인·타인이 같은 조회를 쓰고, 소유자 전용 필드(email·티켓·saveId) 가공은 컨트롤러 몫이다.
  */
 @Service

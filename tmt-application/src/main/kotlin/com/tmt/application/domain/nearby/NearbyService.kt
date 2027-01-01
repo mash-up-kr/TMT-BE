@@ -41,7 +41,7 @@ class NearbyService(
         if (request.south >= request.north || request.west >= request.east) {
             throw TmtException(ErrorCode.VALIDATION_FAILED, "viewport 경계가 뒤집혀 있습니다.")
         }
-        // 없는·비활성 칩은 mock과 같게 빈 결과다 — 쿼리를 낼 이유가 없다
+        // 없는·비활성 칩은 빈 결과다 — 쿼리를 낼 이유가 없다
         if (request.curationTagId != null && !curationTagPort.existsActiveTag(request.curationTagId)) {
             return NearbyPlacesResult(emptyList(), truncated = false)
         }

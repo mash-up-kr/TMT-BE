@@ -141,7 +141,7 @@ class CurationTagAdminService(
     companion object {
         /**
          * `curation_` 접두를 강제한다 — 이 값이 그대로 검색·핀의 `curationTagId` 파라미터이고
-         * FE·mock에 박히므로, 접두가 섞이면 칩인지 구분할 수 없다. 전체 길이는 컬럼 폭 30자 안이다.
+         * FE에 박히므로, 접두가 섞이면 칩인지 구분할 수 없다. 전체 길이는 컬럼 폭 30자 안이다.
          */
         private val ID_PATTERN = Regex("^curation_[a-z0-9_]{1,20}$")
 

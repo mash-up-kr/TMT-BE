@@ -1,8 +1,7 @@
 package com.tmt.application.domain.place
 
 /**
- * 음식 카테고리 14종 (E11 · D4). 테이블이 아니라 서버 상수다 — 정본은 여기고,
- * mock의 `ReviewFormRules.FOOD_CATEGORIES`가 이 값을 참조한다.
+ * 음식 카테고리 14종 (E11 · D4). 테이블이 아니라 서버 상수다.
  */
 object FoodCategories {
     val LABEL_BY_ID: Map<String, String> =

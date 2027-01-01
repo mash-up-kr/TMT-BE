@@ -1,8 +1,7 @@
 package com.tmt.application.domain.media
 
 /**
- * 미디어 업로드 규칙 (M3). 정본은 여기다 — mock의 `ReviewFormRules`가 이 값을 참조한다
- * (mock은 한시적이라 반대 방향 참조는 금지).
+ * 미디어 업로드 규칙 (M3).
  */
 object MediaRules {
     /** 사진 한 장 최대 5MiB (M3) */

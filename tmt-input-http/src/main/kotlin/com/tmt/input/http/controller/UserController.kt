@@ -51,8 +51,7 @@ import org.springframework.web.bind.annotation.RestController
 import java.time.Instant
 
 /**
- * 마이페이지·타인 프로필 실구현 (TMT-274) — UserMockController 10종 중 사용자 9종을 대체한다.
- * 매장 추천(POST /v1/recommendations/places)은 LLM 실구현(TMT-289)까지 mock이 남는다.
+ * 마이페이지·타인 프로필 실구현 (TMT-274).
  * 두 화면은 탭 3종의 항목 스키마·정렬이 같고, 상단과 소유자 전용 필드(email·티켓·saveId)만 다르다 (J-01 §6-1).
  */
 @Tag(name = "마이페이지·타인 프로필", description = "명세 v2 — J · J-01")
