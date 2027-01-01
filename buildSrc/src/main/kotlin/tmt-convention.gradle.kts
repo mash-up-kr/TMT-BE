@@ -9,7 +9,6 @@ plugins {
     id("org.springframework.boot")
     id("io.spring.dependency-management")
     id("org.jetbrains.kotlin.jvm")
-    id("org.jetbrains.kotlin.kapt")
     id("org.jetbrains.kotlin.plugin.spring")
     id("org.jetbrains.kotlin.plugin.jpa")
     id("org.jlleitschuh.gradle.ktlint")
@@ -25,7 +24,6 @@ version = "0.0.1-SNAPSHOT"
 dependencies {
     implementation(libs.bundles.spring.common)
     implementation(libs.bundles.kotlin.spring)
-    annotationProcessor(libs.spring.boot.annotation.processor)
     testImplementation(libs.bundles.test.implementation)
     testRuntimeOnly(libs.bundles.test.runtime)
 }

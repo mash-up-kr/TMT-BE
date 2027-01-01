@@ -15,7 +15,6 @@ dependencies {
     implementation(plugin(libs.plugins.spring.boot))
     implementation(plugin(libs.plugins.spring.dependency.management))
     implementation(plugin(libs.plugins.kotlin.jvm))
-    implementation(plugin(libs.plugins.kotlin.kapt))
     implementation(plugin(libs.plugins.kotlin.spring))
     implementation(plugin(libs.plugins.kotlin.jpa))
     implementation(plugin(libs.plugins.kotlin.lint))
