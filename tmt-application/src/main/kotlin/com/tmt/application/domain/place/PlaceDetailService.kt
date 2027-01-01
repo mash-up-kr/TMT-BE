@@ -84,7 +84,7 @@ class PlaceDetailService(
 
     companion object {
         // 매장 사진은 리뷰에서 파생하므로(P7) 상한이 없으면 무한히 늘어난다.
-        // 최신순 5장 — 그룹 커버(G16)와 같은 수 (계약 문서 §4 기록)
+        // 최신순 5장 — 그룹 커버(G16)와 같은 수
         const val MAX_PHOTOS = 5
     }
 }

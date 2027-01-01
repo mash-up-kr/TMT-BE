@@ -24,7 +24,7 @@ import org.springframework.web.bind.annotation.RestController
 import java.time.Instant
 
 /**
- * 인증 필수 — 비로그인은 클라이언트가 근처보기로 라우팅한다 (A §5-2).
+ * 인증 필수 — 비로그인은 클라이언트가 근처보기로 라우팅한다.
  * 응답이 둘로 나뉜 이유는 피드만 페이징되기 때문이다.
  */
 @Tag(name = "홈", description = "명세 v2 — A. 홈")
