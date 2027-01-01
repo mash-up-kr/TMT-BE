@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.ResponseStatus
 import org.springframework.web.bind.annotation.RestController
 
 /**
- * 사진 업로드 presigned URL 발급 (M1, TMT-202).
+ * 사진 업로드 presigned URL 발급 (M1).
  */
 @Tag(name = "미디어", description = "명세 v2 — F §3-2")
 @RestController

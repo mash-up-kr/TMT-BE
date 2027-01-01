@@ -20,7 +20,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
 /**
- * 홈 실구현의 어댑터 계약 — 응답 형태·ID 표기·커서 왕복·인증 필수가 mock과 같은지 지킨다.
+ * 홈 어댑터 계약 — 응답 형태·ID 표기·커서 왕복·인증 필수를 지킨다.
  */
 class HomeControllerTest {
     private var homeResult = HomeResult(nickname = "하아얀", myGroups = emptyList(), recommendedGroups = emptyList())
@@ -61,7 +61,7 @@ class HomeControllerTest {
     }
 
     @Test
-    fun `내 그룹과 추천 그룹이 mock과 같은 group_ 접두로 나간다`() {
+    fun `내 그룹과 추천 그룹이 group_ 접두로 나간다`() {
         homeResult =
             HomeResult(
                 nickname = "하아얀",
@@ -91,7 +91,7 @@ class HomeControllerTest {
     }
 
     @Test
-    fun `피드 카드가 mock과 같은 접두 ID 표기로 나간다`() {
+    fun `피드 카드가 접두 ID 표기로 나간다`() {
         feedResult = HomeFeedResult(items = listOf(reviewCard()), hasNext = false, sortedByDistance = true)
 
         mockMvc

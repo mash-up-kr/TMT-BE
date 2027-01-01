@@ -24,9 +24,6 @@ import org.springframework.web.bind.annotation.ResponseStatus
 import org.springframework.web.bind.annotation.RestController
 import java.net.URI
 
-/**
- * 그룹 생성·편집 실구현 (TMT-221).
- */
 @Tag(name = "그룹", description = "명세 v2 — D_01. 그룹 탐색 · D_02. 그룹 생성·상세·편집")
 @RestController
 @RequestMapping("/v1/groups")

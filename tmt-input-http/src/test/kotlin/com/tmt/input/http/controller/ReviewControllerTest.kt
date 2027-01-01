@@ -19,7 +19,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
 /**
- * 리뷰 상세·삭제 실구현의 어댑터 계약 — 응답 형태가 mock과 같은지, 티켓 409에 티켓 상태가
+ * 리뷰 상세·삭제 어댑터 계약 — 응답 형태와, 티켓 409에 티켓 상태가
  * 실리는지(규약 §3-2)를 지킨다.
  */
 class ReviewControllerTest {

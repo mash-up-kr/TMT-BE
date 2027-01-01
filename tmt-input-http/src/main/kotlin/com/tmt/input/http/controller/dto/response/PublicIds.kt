@@ -4,9 +4,7 @@ import com.tmt.common.exception.ErrorCode
 import com.tmt.common.exception.TmtException
 
 /**
- * 외부 ID 표기 — 명세 예시와 같은 접두 형식(`rv_`·`place_`·`user_`·`sp_`)을
- * 실구현에서도 유지한다 (TMT-228 결정). FE가 들고 있는 표기가 실구현 전환에서
- * 흔들리지 않게 하기 위한 것으로, 계약 문서 "명세 반영이 필요한 것"에 기록돼 있다.
+ * 외부 ID 표기 — 명세 예시와 같은 접두 형식(`rv_`·`place_`·`user_`·`sp_`)을 쓴다.
  */
 object PublicIds {
     fun review(id: Long) = "rv_$id"

@@ -20,7 +20,7 @@ import org.springframework.web.bind.annotation.RequestParam
 import org.springframework.web.bind.annotation.RestController
 
 /**
- * 매장 검색 실구현 (TMT-195). 근처보기 검색·칩(B §2-2)과 리뷰 작성 1단계(F §2-1)가
+ * 매장 검색. 근처보기 검색·칩(B §2-2)과 리뷰 작성 1단계(F §2-1)가
  * 이 엔드포인트를 공유한다.
  */
 @Tag(name = "매장 검색", description = "명세 v2 — B §2-2 · F §2-1")

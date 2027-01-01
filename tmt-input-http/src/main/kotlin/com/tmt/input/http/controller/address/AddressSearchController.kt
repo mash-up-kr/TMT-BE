@@ -19,10 +19,9 @@ import org.springframework.web.bind.annotation.RequestParam
 import org.springframework.web.bind.annotation.RestController
 
 /**
- * 주소 검색 실구현 (TMT-192) — 행안부 juso 프록시다.
+ * 주소 검색 — 행안부 juso 프록시다.
  *
- * 응답에 좌표가 없고 `addressId`가 서명 토큰이다. 좌표를 빼는 이유는 SSOT가 서버에만 있어야 클라이언트가
- * 임의 좌표로 매장을 만들 수 없기 때문이다 (F §2-2).
+ * 응답에 좌표를 싣지 않고 `addressId`를 서명 토큰으로 준다. 클라이언트가 임의 좌표로 매장을 만들 수 없게 한다 (F §2-2).
  */
 @Tag(name = "주소 검색", description = "명세 v2 — F §2-2")
 @RestController

@@ -51,8 +51,7 @@ import org.springframework.web.bind.annotation.RestController
 import java.time.Instant
 
 /**
- * 마이페이지·타인 프로필 실구현 (TMT-274).
- * 두 화면은 탭 3종의 항목 스키마·정렬이 같고, 상단과 소유자 전용 필드(email·티켓·saveId)만 다르다 (J-01 §6-1).
+ * 마이페이지와 타인 프로필은 탭 3종의 항목 스키마·정렬이 같고, 상단과 소유자 전용 필드(email·티켓·saveId)만 다르다 (J-01 §6-1).
  */
 @Tag(name = "마이페이지·타인 프로필", description = "명세 v2 — J · J-01")
 @RestController

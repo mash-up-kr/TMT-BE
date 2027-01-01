@@ -19,7 +19,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
-/** 리뷰 공유 집합 실구현의 어댑터 계약 — 응답 형태·ID 표기·커서가 mock과 같은지 지킨다. */
+/** 리뷰 공유 집합 어댑터 계약 — 응답 형태·ID 표기·커서를 지킨다. */
 class GroupShareControllerTest {
     private var lastListRequest: ReviewSharesRequest? = null
     private var lastReplace: Triple<Long, Long, List<Long>>? = null
@@ -45,7 +45,7 @@ class GroupShareControllerTest {
             .build()
 
     @Test
-    fun `공유 목록이 mock과 같은 형태로 나간다 — rv_ 접두·sharedCount`() {
+    fun `공유 목록이 rv_ 접두와 sharedCount를 담아 나간다`() {
         listResult = ReviewSharesResult(items = listOf(item()), sharedCount = 2, hasNext = false)
 
         mockMvc

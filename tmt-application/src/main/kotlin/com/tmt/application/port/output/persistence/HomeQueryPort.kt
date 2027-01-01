@@ -3,7 +3,7 @@ package com.tmt.application.port.output.persistence
 import java.time.Instant
 
 /**
- * 홈 읽기 (TMT-230). 그룹 테이블을 읽지만 그룹 실구현(TMT-220~223)과 파일을 나눠 둔다 —
+ * 홈 읽기. 그룹 테이블을 읽지만 그룹 포트와 파일을 나눠 둔다 —
  * 홈이 필요로 하는 모양(내 그룹 가입순·피드 키셋)이 그룹 목록과 달라서다.
  * **추천 캐러셀은 여기 없다** — 그룹 탐색의 추천순과 같은 목록이라 GroupExplorePort가 준다 (TMT-305).
  * 키셋·집계는 SQL이, 카드 조립은 서비스가 한다.

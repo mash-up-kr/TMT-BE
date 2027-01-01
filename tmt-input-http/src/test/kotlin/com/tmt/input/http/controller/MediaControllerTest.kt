@@ -18,8 +18,7 @@ import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
 /**
- * 발급 계약(assetId·uploadUrl·expiresAt)이 mock과 같은지 지킨다 — 형태가 같아야
- * FE orval 재생성이 필요 없다 (TMT-202 승인 기준).
+ * 발급 계약(assetId·uploadUrl·expiresAt)을 지킨다.
  */
 class MediaControllerTest {
     private var lastOwnerId: Long? = null

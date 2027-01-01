@@ -18,7 +18,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPat
 import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 import org.springframework.test.web.servlet.setup.MockMvcBuilders
 
-/** 그룹 생성·편집 실구현의 어댑터 계약 — 응답 형태·ID 표기·assetId 파싱이 mock과 같은지 지킨다. */
+/** 그룹 생성·편집 어댑터 계약 — 응답 형태·ID 표기·assetId 파싱을 지킨다. */
 class GroupCommandControllerTest {
     private var lastCreate: GroupCommand? = null
     private var lastUpdate: Pair<Long, GroupCommand>? = null
@@ -43,7 +43,7 @@ class GroupCommandControllerTest {
             .build()
 
     @Test
-    fun `생성은 201과 Location, mock과 같은 상세 형태로 응답한다`() {
+    fun `생성은 201과 Location, 상세 형태로 응답한다`() {
         mockMvc
             .perform(
                 post("/v1/groups")

@@ -18,7 +18,7 @@ import org.springframework.test.web.servlet.result.MockMvcResultMatchers.status
 import org.springframework.test.web.servlet.setup.MockMvcBuilders
 import java.time.Instant
 
-/** 그룹 상세·리뷰 목록 실구현의 어댑터 계약 — 마스킹·게이트·커서가 mock과 같은지 지킨다. */
+/** 그룹 상세·리뷰 목록 어댑터 계약 — 마스킹·게이트·커서를 지킨다. */
 class GroupQueryControllerTest {
     private var lastRequest: GroupReviewsRequest? = null
     private var reviewsResult = GroupReviewsResult(items = emptyList(), gated = false, hasNext = false)
@@ -38,7 +38,7 @@ class GroupQueryControllerTest {
             .build()
 
     @Test
-    fun `상세가 mock과 같은 형태로 나간다 — 라벨·접두 ID·커버`() {
+    fun `상세가 라벨과 접두 ID, 커버를 담아 나간다`() {
         mockMvc
             .perform(get("/v1/groups/group_7").requestAttr(UserIdArgumentResolver.USER_ID_ATTRIBUTE, 1L))
             .andExpect(status().isOk)
