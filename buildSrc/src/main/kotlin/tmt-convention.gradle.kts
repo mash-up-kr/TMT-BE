@@ -24,7 +24,6 @@ version = "0.0.1-SNAPSHOT"
 dependencies {
     implementation(libs.bundles.spring.common)
     implementation(libs.bundles.kotlin.spring)
-    annotationProcessor(libs.spring.boot.annotation.processor)
     testImplementation(libs.bundles.test.implementation)
     testRuntimeOnly(libs.bundles.test.runtime)
 }
